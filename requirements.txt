@@ -1,0 +1,16 @@
+customtkinter
+matplotlib
+numpy
+networkx
+Pillow
+darkdetect
+packaging
+contourpy
+cycler
+fonttools
+kiwisolver
+pyparsing
+python-dateutil
+six
+llama-cpp-python
+requests
